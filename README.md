@@ -7,7 +7,7 @@
 
 > 🎨 **配套技能**：`fashion-studio`（服装全流程：企划/出图/视频/赛事）——两个技能可独立使用，也可协同工作。
 
-License: **CC BY 4.0**（使用须署名）· 版本 1.6.14 · 作者：hexiaoyu0525-design
+License: **CC BY 4.0**（使用须署名）· 版本 1.6.15 · 作者：hexiaoyu0525-design
 
 ---
 
