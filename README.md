@@ -161,7 +161,7 @@ pattern-texture-skill/
 ├─ scripts/
 │  └─ check-skill.py            # 结构自检（指针/孤儿/行数/锚点/前缀/自指/编号/元数据/版本/树/目录），不加载进上下文
 ├─ tests/
-│  └─ eval-set.md               # 8 条代表任务评测集（触发 / 路由 / 判据），不加载进上下文
+│  └─ eval-set.md               # 代表任务评测集（触发 / 路由 / 判据），不加载进上下文
 └─ references/                  # 全部方法论（Agent 按需加载）
    ├─ composition-basics.md      # 构成·认识层（术语四层/五类骨格/点阵·错位·环绕/复杂度/速查）
    ├─ composition-structure.md   # 构成·结构层（四方连续拼接/接缝/正负形/疏密）
